@@ -1,0 +1,999 @@
+{
+  "workspaces": {
+    "空": {
+      "main": {
+        "id": "5db6eb6553e495ac",
+        "type": "split",
+        "children": [
+          {
+            "id": "3c242f2183a93ca2",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "413e3a4e6be16900",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "新标签页"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "5c27dd8e9de9eaa6",
+        "type": "split",
+        "children": [
+          {
+            "id": "1724aaeefa27bd7d",
+            "type": "tabs",
+            "dimension": 70.85781433607521,
+            "children": [
+              {
+                "id": "4cec93f9b0cb2491",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "文件列表"
+                }
+              },
+              {
+                "id": "1b6cb2b584951d9d",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": true,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "搜索"
+                }
+              },
+              {
+                "id": "4491b3d09ecc612e",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "书签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "0d979708ac307d67",
+            "type": "tabs",
+            "dimension": 29.142185663924796,
+            "children": [
+              {
+                "id": "02c00ff30ab89fb9",
+                "type": "leaf",
+                "state": {
+                  "type": "localgraph",
+                  "state": {
+                    "options": {
+                      "collapse-filter": true,
+                      "search": "",
+                      "localJumps": 1,
+                      "localBacklinks": true,
+                      "localForelinks": true,
+                      "localInterlinks": false,
+                      "showTags": false,
+                      "showAttachments": false,
+                      "hideUnresolved": false,
+                      "collapse-color-groups": true,
+                      "colorGroups": [],
+                      "collapse-display": false,
+                      "showArrow": true,
+                      "textFadeMultiplier": 0,
+                      "nodeSizeMultiplier": 0.911373833772523,
+                      "lineSizeMultiplier": 1.00106117797878,
+                      "collapse-forces": false,
+                      "centerStrength": 0.493839470123211,
+                      "repelStrength": 9.78562780428744,
+                      "linkStrength": 1,
+                      "linkDistance": 191,
+                      "scale": 0.1571292377866152,
+                      "close": true
+                    },
+                    "file": "工作目录/任务管理/006_Tasks/Deadline/10.30 Excel 绘图功能教程总结.md"
+                  },
+                  "icon": "lucide-git-fork",
+                  "title": "关系图谱"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 249.5041847229004,
+        "collapsed": true
+      },
+      "right": {
+        "id": "f801adc902d949bb",
+        "type": "split",
+        "children": [
+          {
+            "id": "8f5af3f3c8732b99",
+            "type": "tabs",
+            "dimension": 65.6599552572707,
+            "children": [
+              {
+                "id": "4eccc7caaa11e297",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "大纲"
+                }
+              },
+              {
+                "id": "6ce0948dac93377d",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "学习记录/网课听讲/正学/编程/计算机视觉图像处理/计算机视觉研究方向.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "计算机视觉研究方向 的反向链接列表"
+                }
+              },
+              {
+                "id": "daa530359f113411",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "学习记录/网课听讲/正学/编程/计算机视觉图像处理/计算机视觉研究方向.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "计算机视觉研究方向 的出链列表"
+                }
+              },
+              {
+                "id": "ad3cf2e47dbaf62a",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": true,
+                    "searchQuery": "dur"
+                  },
+                  "icon": "lucide-archive",
+                  "title": "添加笔记属性"
+                }
+              },
+              {
+                "id": "24e9e5918d7bc826",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "标签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "4f9e47094973d3bb",
+            "type": "tabs",
+            "dimension": 34.34004474272931,
+            "children": [
+              {
+                "id": "abb080975e9d32a5",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 249.5
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:打开快速切换": false,
+          "graph:查看关系图谱": false,
+          "canvas:新建白板": false,
+          "templates:插入模板": false,
+          "daily-notes:打开/创建今天的日记": false,
+          "command-palette:打开命令面板": false,
+          "markdown-importer:打开 Markdown 格式转换器": false,
+          "workspaces:管理工作区布局": false,
+          "obsidian-excalidraw-plugin:新建绘图文件": false,
+          "media-extended:Open external media": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "templater-obsidian:Templater": false
+        }
+      },
+      "active": "413e3a4e6be16900",
+      "mtime": "2025-10-15T21:04:15+08:00"
+    },
+    "工作": {
+      "main": {
+        "id": "5db6eb6553e495ac",
+        "type": "split",
+        "children": [
+          {
+            "id": "05807aa7b890702d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "e6d5e8589a3b5bd5",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "工作目录/任务管理/006_Tasks/Breakdown/油藏设计/井网密度计算.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "井网密度计算"
+                }
+              },
+              {
+                "id": "aae17b84020a78d4",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "工作目录/储存/拓展/LongtimeGoals.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "LongtimeGoals"
+                }
+              },
+              {
+                "id": "67f8b2ac719ebad7",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "学习记录/资料/课程学习/25秋/石油工程综合设计/课件/油藏设计/石油工程综合设计－油藏工程设计内容及要求_2025.pdf",
+                    "page": 135,
+                    "left": 3,
+                    "top": -29,
+                    "zoom": 0.5771971496437055
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "石油工程综合设计－油藏工程设计内容及要求_2025"
+                }
+              }
+            ]
+          },
+          {
+            "id": "96473f25c92f929a",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "d7e4d4fc00ab6355",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习记录/笔记/课程学习/25秋/石油工程综合设计/油藏设计/课程/总述/4. 油藏工程设计重点难点解析.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "4. 油藏工程设计重点难点解析"
+                }
+              },
+              {
+                "id": "2874609065349d1c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "工作目录/任务管理/006_Tasks/Deadline/10.27 油藏设计.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "10.27 油藏设计"
+                }
+              },
+              {
+                "id": "e14d14c71299cab1",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "工作目录/任务管理/004_Daily/2025-10-20.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "2025-10-20"
+                }
+              }
+            ],
+            "currentTab": 2
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "5c27dd8e9de9eaa6",
+        "type": "split",
+        "children": [
+          {
+            "id": "1724aaeefa27bd7d",
+            "type": "tabs",
+            "dimension": 70.85781433607521,
+            "children": [
+              {
+                "id": "4cec93f9b0cb2491",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": true
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "文件列表"
+                }
+              },
+              {
+                "id": "1b6cb2b584951d9d",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "blog",
+                    "matchingCase": true,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "byModifiedTime"
+                  },
+                  "icon": "lucide-search",
+                  "title": "搜索"
+                }
+              },
+              {
+                "id": "4491b3d09ecc612e",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "书签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "0d979708ac307d67",
+            "type": "tabs",
+            "dimension": 29.142185663924796,
+            "children": [
+              {
+                "id": "02c00ff30ab89fb9",
+                "type": "leaf",
+                "state": {
+                  "type": "localgraph",
+                  "state": {
+                    "file": "工作目录/任务管理/004_Daily/2025-10-20.md",
+                    "options": {
+                      "collapse-filter": true,
+                      "search": "",
+                      "localJumps": 1,
+                      "localBacklinks": true,
+                      "localForelinks": true,
+                      "localInterlinks": false,
+                      "showTags": false,
+                      "showAttachments": false,
+                      "hideUnresolved": false,
+                      "collapse-color-groups": true,
+                      "colorGroups": [],
+                      "collapse-display": false,
+                      "showArrow": true,
+                      "textFadeMultiplier": 0,
+                      "nodeSizeMultiplier": 0.911373833772523,
+                      "lineSizeMultiplier": 1.00106117797878,
+                      "collapse-forces": false,
+                      "centerStrength": 0.493839470123211,
+                      "repelStrength": 9.78562780428744,
+                      "linkStrength": 1,
+                      "linkDistance": 191,
+                      "scale": 0.47698289100313296,
+                      "close": true
+                    }
+                  },
+                  "icon": "lucide-git-fork",
+                  "title": "2025-10-20 的关系图"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 557.5041847229004,
+        "collapsed": true
+      },
+      "right": {
+        "id": "f801adc902d949bb",
+        "type": "split",
+        "children": [
+          {
+            "id": "8f5af3f3c8732b99",
+            "type": "tabs",
+            "dimension": 65.6599552572707,
+            "children": [
+              {
+                "id": "4eccc7caaa11e297",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "工作目录/任务管理/004_Daily/2025-10-20.md",
+                    "followCursor": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "2025-10-20 的大纲"
+                }
+              },
+              {
+                "id": "6ce0948dac93377d",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "学习记录/网课听讲/正学/编程/计算机视觉图像处理/计算机视觉研究方向.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "计算机视觉研究方向 的反向链接列表"
+                }
+              },
+              {
+                "id": "daa530359f113411",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "学习记录/网课听讲/正学/编程/计算机视觉图像处理/计算机视觉研究方向.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "计算机视觉研究方向 的出链列表"
+                }
+              },
+              {
+                "id": "ad3cf2e47dbaf62a",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": true,
+                    "searchQuery": "dur"
+                  },
+                  "icon": "lucide-archive",
+                  "title": "添加笔记属性"
+                }
+              },
+              {
+                "id": "24e9e5918d7bc826",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "标签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "4f9e47094973d3bb",
+            "type": "tabs",
+            "dimension": 34.34004474272931,
+            "children": [
+              {
+                "id": "abb080975e9d32a5",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 240.5
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:打开快速切换": false,
+          "graph:查看关系图谱": false,
+          "canvas:新建白板": false,
+          "templates:插入模板": false,
+          "daily-notes:打开/创建今天的日记": false,
+          "command-palette:打开命令面板": false,
+          "markdown-importer:打开 Markdown 格式转换器": false,
+          "workspaces:管理工作区布局": false,
+          "obsidian-excalidraw-plugin:新建绘图文件": false,
+          "media-extended:Open external media": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "templater-obsidian:Templater": false
+        }
+      },
+      "active": "e14d14c71299cab1",
+      "mtime": "2025-10-20T15:09:29+08:00"
+    },
+    "采油设计": {
+      "main": {
+        "id": "5db6eb6553e495ac",
+        "type": "split",
+        "children": [
+          {
+            "id": "f1d556c5c198ed3b",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "0fc074abb5bb2b86",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习记录/笔记/课程学习/25秋/01石油工程综合设计/02采油设计/00软件/04新版软件视频.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "04新版软件视频"
+                }
+              },
+              {
+                "id": "3b9b0273ae823d0e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "工作目录/01任务管理/006_Tasks/Breakdown/02采油设计/02举升工艺设计.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "02举升工艺设计"
+                }
+              },
+              {
+                "id": "bdaa0f01774d607a",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习记录/笔记/课程学习/25秋/01石油工程综合设计/02采油设计/00软件/03软件教学视频.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "03软件教学视频"
+                }
+              }
+            ],
+            "currentTab": 2
+          },
+          {
+            "id": "9eac0e23c5b7afd0",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "0fc5f6b608703fc6",
+                "type": "leaf",
+                "state": {
+                  "type": "mx-url",
+                  "state": {
+                    "mx": {
+                      "json": {
+                        "media": {
+                          "type": "url:direct",
+                          "url": "file:///E:/03Learn/25autumn/%E8%AF%BE%E7%A8%8B/%E9%87%87%E6%B2%B9%E8%AE%BE%E8%AE%A1/IPEB%E9%87%87%E6%B2%B9%E8%AE%BE%E8%AE%A1%E5%B9%B3%E5%8F%B0%E8%AE%B2%E8%A7%A32023-10-14/IPEB%E9%87%87%E6%B2%B9%E8%AE%BE%E8%AE%A1%E5%B9%B3%E5%8F%B0%E8%AE%B2%E8%A7%A32023-10-14.mp4"
+                        },
+                        "hash": {
+                          "tempFragment": {
+                            "start": 4732.76,
+                            "end": -1
+                          }
+                        }
+                      },
+                      "meta": {
+                        "values": {
+                          "media.url": [
+                            "URL"
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "icon": "lucide-file-video",
+                  "title": "IPEB采油设计平台讲解2023-10-14.mp4"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "5c27dd8e9de9eaa6",
+        "type": "split",
+        "children": [
+          {
+            "id": "1724aaeefa27bd7d",
+            "type": "tabs",
+            "dimension": 70.85781433607521,
+            "children": [
+              {
+                "id": "4cec93f9b0cb2491",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": true
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "文件列表"
+                }
+              },
+              {
+                "id": "1b6cb2b584951d9d",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": true,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "byModifiedTimeReverse"
+                  },
+                  "icon": "lucide-search",
+                  "title": "搜索"
+                }
+              },
+              {
+                "id": "4491b3d09ecc612e",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "书签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "0d979708ac307d67",
+            "type": "tabs",
+            "dimension": 29.142185663924796,
+            "children": [
+              {
+                "id": "02c00ff30ab89fb9",
+                "type": "leaf",
+                "state": {
+                  "type": "localgraph",
+                  "state": {
+                    "file": "工作目录/01任务管理/006_Tasks/Breakdown/02采油设计/02举升工艺设计.md",
+                    "options": {
+                      "collapse-filter": true,
+                      "search": "",
+                      "localJumps": 1,
+                      "localBacklinks": true,
+                      "localForelinks": true,
+                      "localInterlinks": false,
+                      "showTags": false,
+                      "showAttachments": false,
+                      "hideUnresolved": false,
+                      "collapse-color-groups": true,
+                      "colorGroups": [],
+                      "collapse-display": false,
+                      "showArrow": true,
+                      "textFadeMultiplier": 0,
+                      "nodeSizeMultiplier": 0.911373833772523,
+                      "lineSizeMultiplier": 1.00106117797878,
+                      "collapse-forces": false,
+                      "centerStrength": 0.493839470123211,
+                      "repelStrength": 9.78562780428744,
+                      "linkStrength": 1,
+                      "linkDistance": 191,
+                      "scale": 0.32942321569681415,
+                      "close": true
+                    }
+                  },
+                  "icon": "lucide-git-fork",
+                  "title": "02举升工艺设计 的关系图"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 340.0041847229004,
+        "collapsed": true
+      },
+      "right": {
+        "id": "f801adc902d949bb",
+        "type": "split",
+        "children": [
+          {
+            "id": "8f5af3f3c8732b99",
+            "type": "tabs",
+            "dimension": 65.6599552572707,
+            "children": [
+              {
+                "id": "4eccc7caaa11e297",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "大纲"
+                }
+              },
+              {
+                "id": "6ce0948dac93377d",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "工作目录/01任务管理/004_Daily/2025-10-30.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "2025-10-30 的反向链接列表"
+                }
+              },
+              {
+                "id": "daa530359f113411",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "file": "工作目录/01任务管理/004_Daily/2025-10-30.md",
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "2025-10-30 的出链列表"
+                }
+              },
+              {
+                "id": "ad3cf2e47dbaf62a",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": true,
+                    "searchQuery": "dur"
+                  },
+                  "icon": "lucide-archive",
+                  "title": "添加笔记属性"
+                }
+              },
+              {
+                "id": "24e9e5918d7bc826",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "标签"
+                }
+              }
+            ]
+          },
+          {
+            "id": "4f9e47094973d3bb",
+            "type": "tabs",
+            "dimension": 34.34004474272931,
+            "children": [
+              {
+                "id": "abb080975e9d32a5",
+                "type": "leaf",
+                "state": {
+                  "type": "calendar",
+                  "state": {},
+                  "icon": "calendar-with-checkmark",
+                  "title": "Calendar"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 233.5
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:打开快速切换": false,
+          "canvas:新建白板": false,
+          "templates:插入模板": false,
+          "daily-notes:打开/创建今天的日记": false,
+          "command-palette:打开命令面板": false,
+          "markdown-importer:打开 Markdown 格式转换器": false,
+          "graph:查看关系图谱": false,
+          "workspaces:管理工作区布局": false,
+          "obsidian-excalidraw-plugin:新建绘图文件": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "templater-obsidian:Templater": false,
+          "media-extended:Open external media": false
+        }
+      },
+      "active": "0fc5f6b608703fc6",
+      "mtime": "2025-11-04T19:46:19+08:00"
+    }
+  },
+  "active": "空"
+}

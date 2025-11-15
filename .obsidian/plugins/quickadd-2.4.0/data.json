@@ -1,0 +1,1705 @@
+{
+  "choices": [
+    {
+      "id": "191d0ee7-5cca-4b5f-bd6a-2465617b6b99",
+      "name": "Capture-Daily",
+      "type": "Multi",
+      "command": false,
+      "choices": [
+        {
+          "id": "41493790-0b27-4067-82ea-19d0c7e2794e",
+          "name": "capture- review_template",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "# Summary\n## 01存在问题\n\n\n## 02优秀之处\n\n\n## 03后续调整\n\n\n"
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        },
+        {
+          "id": "fa14ce51-5fe4-4c3a-a3b2-7b01d1a9e165",
+          "name": "capture- time_insert",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "{{DATE}} {{time}}: "
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        },
+        {
+          "id": "b79af75c-a156-4503-8242-946509fbe9f9",
+          "name": "Multi- Task_Daily",
+          "type": "Multi",
+          "command": false,
+          "choices": [
+            {
+              "id": "c792000c-0691-4a14-a119-050de149ffea",
+              "name": "capture task_tomorrow in a daily",
+              "type": "Capture",
+              "command": true,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [ ] **{{value:Which type of task ?}}**: {{value:Describe the task .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Opportunities & Action Plan",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "974ebb9c-a70d-4ffb-ae40-197fdc4ef0fe",
+              "name": "capture -emotion record in daily",
+              "type": "Capture",
+              "command": true,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- {{time}} **{{value: How do you feel?}}**: {{value: What caused you to feel like that ?}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Emotion",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": true,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "66e4fd66-b9c5-4073-800b-a6415b6a41a6",
+              "name": "capture -log in a daily",
+              "type": "Multi",
+              "command": true,
+              "choices": [
+                {
+                  "id": "d0870e19-2ecd-4381-a4fd-867193cee8c0",
+                  "name": "capture -00daily",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- {{time}} *日常*：{{value:What happened in a daily?}}\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### What happened today?",
+                    "insertAtEnd": true,
+                    "considerSubsections": false,
+                    "createIfNotFound": true,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                },
+                {
+                  "id": "e608aeb8-0e80-4833-b22e-9baca9012944",
+                  "name": "capture -01Learn",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- [*] {{time}}：{{value:What happened ?}}\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### What happened today?",
+                    "insertAtEnd": true,
+                    "considerSubsections": false,
+                    "createIfNotFound": true,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                },
+                {
+                  "id": "ea00ce30-fd90-4629-a3d2-ed490460cff1",
+                  "name": "capture -11daily write",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": true,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- {{value:What time is it?}} *日常*：{{value:What happened in a daily?}}\n"
+                  },
+                  "insertAfter": {
+                    "enabled": false,
+                    "after": "### What happened today?",
+                    "insertAtEnd": true,
+                    "considerSubsections": false,
+                    "createIfNotFound": true,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                },
+                {
+                  "id": "d76eefd2-8d8a-4344-98a6-4c42020fa800",
+                  "name": "capture -03Notice",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- [n] {{time}}：{{value:What happened in a daily?}}\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### What happened today?",
+                    "insertAtEnd": true,
+                    "considerSubsections": false,
+                    "createIfNotFound": true,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                },
+                {
+                  "id": "79359465-bd51-499f-89f5-32add442403d",
+                  "name": "capture -02Work",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- [p] {{time}} **{{value:What's type of work?}}**：{{value:What happened ?}}\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### What happened today?",
+                    "insertAtEnd": true,
+                    "considerSubsections": false,
+                    "createIfNotFound": true,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                },
+                {
+                  "id": "b7f1dfd0-3ab4-4e36-b9d5-4090d692a683",
+                  "name": "capture -04IDEA",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- [i] {{time}}：{{value:What happened ?}}\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### What happened today?",
+                    "insertAtEnd": true,
+                    "considerSubsections": false,
+                    "createIfNotFound": true,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                }
+              ],
+              "collapsed": false
+            }
+          ],
+          "collapsed": false
+        },
+        {
+          "id": "1e35ccf5-8b95-4a43-b3ae-d401bac8d9ec",
+          "name": "multi -!?? in a daily",
+          "type": "Multi",
+          "command": true,
+          "choices": [
+            {
+              "id": "e1643084-9a81-4a02-a032-e5407b386bd4",
+              "name": "capture -01 question",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [?] {{time}} **{{value:Which type of question ?}}**：{{value:Describe the question .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Thoughts & Problems",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "3d2696d0-d5d9-4d22-8a7f-5182697b99e6",
+              "name": "capture -02 idea",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [I] {{time}}：{{value:Describe the idea.}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Thoughts & Problems",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "08d36199-0da8-4aca-98b0-9fd412b4fa71",
+              "name": "capture -03 ToDo",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [?] {{time}} **{{value:Which type of ToDo ?}}**：{{value:Describe the ToDo .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Thoughts & Problems",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "5696447e-1e54-446f-a89c-b7c6211c4f45",
+              "name": "capture -04 optimization in a daily",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [*] {{time}} **{{value:Which type of Optimization ?}}**：{{value:Describe the Optimization .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Thoughts & Problems",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "a4ced4bb-f1c8-41b3-99c3-0b36e7034739",
+              "name": "capture -05 information",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [i] {{time}}：{{value:Describe the Information .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Thoughts & Problems",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            }
+          ],
+          "collapsed": true
+        },
+        {
+          "id": "9daf416f-2098-4ddf-8978-6a303e3a1ff5",
+          "name": "capture -memo in a daily",
+          "type": "Multi",
+          "command": true,
+          "choices": [
+            {
+              "id": "9b340e00-d15f-4e25-9fd7-f5ca1920bf11",
+              "name": "00Daily-memo",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [ ] {{time}}：{{value:Describe the memo .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Memo",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            },
+            {
+              "id": "cb44e3c8-c1a4-4bef-8861-397413fe2b82",
+              "name": "01Idea-memo",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+              "captureToActiveFile": false,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "- [I] {{time}}：{{value:Describe the memo .}}\n"
+              },
+              "insertAfter": {
+                "enabled": true,
+                "after": "### Memo",
+                "insertAtEnd": true,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            }
+          ],
+          "collapsed": true
+        }
+      ],
+      "collapsed": false
+    },
+    {
+      "id": "5664f983-8842-41aa-aa93-d467ea198cb9",
+      "name": "Lecture-templates",
+      "type": "Multi",
+      "command": false,
+      "choices": [
+        {
+          "id": "f3175e0f-9193-4ef7-8e83-88c9296c5f85",
+          "name": "template- Lecture-review",
+          "type": "Template",
+          "command": true,
+          "templatePath": "工作目录/储存/templates/Lecture/0.2 Lecture-review(Templater Basic Version).md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "0. {{value:请输入课程名}}"
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "学习记录/笔记/课程学习/{{value:请输入课程名}}"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsMode": "Increment the file name",
+          "setFileExistsBehavior": false
+        }
+      ],
+      "collapsed": true
+    },
+    {
+      "id": "58752101-202a-4713-93ea-06dbba0a22db",
+      "name": "Files-templates",
+      "type": "Multi",
+      "command": false,
+      "choices": [
+        {
+          "id": "b0b7321e-5ce8-47a6-97d4-6a0092406fe6",
+          "name": "template- web_recom_book",
+          "type": "Template",
+          "command": true,
+          "templatePath": "工作目录/储存/templates/Books/template- book-web_recommendation.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:请输入书名}}"
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "工作目录/储存/拓展/Books"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsMode": "Increment the file name",
+          "setFileExistsBehavior": false
+        }
+      ],
+      "collapsed": true
+    },
+    {
+      "id": "581e2fdb-81a8-4c21-b179-10e9bac4474c",
+      "name": "Multi-tasks",
+      "type": "Multi",
+      "command": false,
+      "choices": [
+        {
+          "id": "b0ae01cd-2be0-4c1c-9881-73b2dc401c99",
+          "name": "micro- deadline_task",
+          "type": "Macro",
+          "command": true,
+          "runOnStartup": false,
+          "macro": {
+            "name": "micro- deadline_task",
+            "id": "c824b203-e429-4cd4-8a4c-776162117288",
+            "commands": [
+              {
+                "name": "capture -deadline_task",
+                "type": "NestedChoice",
+                "id": "c96635c0-50e8-47e9-9190-91d753ef9a52",
+                "choice": {
+                  "id": "ab23241a-66c7-4edd-b013-9829c2aef418",
+                  "name": "capture -deadline_task",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- [ ] [[{{VALUE:输入截止项目名称}}]]\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### Deadline task",
+                    "insertAtEnd": false,
+                    "considerSubsections": false,
+                    "createIfNotFound": false,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                }
+              },
+              {
+                "name": "template- dealine_task",
+                "type": "NestedChoice",
+                "id": "7a569001-4116-4219-a618-2222b4e77aac",
+                "choice": {
+                  "id": "04f9b42a-bc7b-4351-9866-fd6efd296632",
+                  "name": "template- dealine_task",
+                  "type": "Template",
+                  "command": false,
+                  "templatePath": "工作目录/储存/templates/Tasks/Deadline Task.md",
+                  "fileNameFormat": {
+                    "enabled": true,
+                    "format": "{{VALUE:输入截止项目名称}}"
+                  },
+                  "folder": {
+                    "enabled": true,
+                    "folders": [
+                      "工作目录/01任务管理/006_Tasks/Deadline"
+                    ],
+                    "chooseWhenCreatingNote": false,
+                    "createInSameFolderAsActiveFile": false,
+                    "chooseFromSubfolders": false
+                  },
+                  "appendLink": false,
+                  "openFile": true,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  },
+                  "fileExistsMode": "Nothing",
+                  "setFileExistsBehavior": false
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "a9f3cf7b-ca09-40bb-b1bd-925e45d747ad",
+          "name": "micro- schedule_task",
+          "type": "Macro",
+          "command": true,
+          "runOnStartup": false,
+          "macro": {
+            "name": "micro- schedule_task",
+            "id": "0d9da467-5a44-4224-a9dc-66771f0fd817",
+            "commands": [
+              {
+                "name": "capture -schedule_task",
+                "type": "NestedChoice",
+                "id": "ed1be004-344d-4d2e-8fcb-e7f0785ec1d7",
+                "choice": {
+                  "id": "ab23241a-66c7-4edd-b013-9829c2aef418",
+                  "name": "capture -schedule_task",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "工作目录/01任务管理/004_Daily/{{DATE:YYYY-MM-DD}}",
+                  "captureToActiveFile": false,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "- [ ] [[{{VALUE:输入定期项目名称}}]]\n"
+                  },
+                  "insertAfter": {
+                    "enabled": true,
+                    "after": "### Schedule task",
+                    "insertAtEnd": false,
+                    "considerSubsections": false,
+                    "createIfNotFound": false,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                }
+              },
+              {
+                "name": "template- schedule_task",
+                "type": "NestedChoice",
+                "id": "f1ae3543-184f-487a-9393-ba271a7c2a31",
+                "choice": {
+                  "id": "04f9b42a-bc7b-4351-9866-fd6efd296632",
+                  "name": "template- schedule_task",
+                  "type": "Template",
+                  "command": false,
+                  "templatePath": "工作目录/储存/templates/Tasks/Schedule Task.md",
+                  "fileNameFormat": {
+                    "enabled": true,
+                    "format": "{{VALUE:输入定期项目名称}}"
+                  },
+                  "folder": {
+                    "enabled": true,
+                    "folders": [
+                      "工作目录/01任务管理/006_Tasks/Schedule"
+                    ],
+                    "chooseWhenCreatingNote": false,
+                    "createInSameFolderAsActiveFile": false,
+                    "chooseFromSubfolders": false
+                  },
+                  "appendLink": false,
+                  "openFile": true,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  },
+                  "fileExistsMode": "Append to the bottom of the file",
+                  "setFileExistsBehavior": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "e4b0ff80-d4eb-47c3-8fc2-d1609867929a",
+          "name": "micro -breakdown_task",
+          "type": "Macro",
+          "command": true,
+          "runOnStartup": false,
+          "macro": {
+            "name": "micro -breakdown_task",
+            "id": "d1f9dcd7-1155-46a6-a7b1-cc12981934e0",
+            "commands": [
+              {
+                "name": "capture -breakdown_task",
+                "type": "NestedChoice",
+                "id": "97d5483c-7743-45f7-8ee1-89deaab3bf47",
+                "choice": {
+                  "id": "ab23241a-66c7-4edd-b013-9829c2aef418",
+                  "name": "capture -breakdown_task",
+                  "type": "Capture",
+                  "command": false,
+                  "appendLink": false,
+                  "captureTo": "",
+                  "captureToActiveFile": true,
+                  "createFileIfItDoesntExist": {
+                    "enabled": true,
+                    "createWithTemplate": true,
+                    "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+                  },
+                  "format": {
+                    "enabled": true,
+                    "format": "[[{{VALUE:输入分解任务名称}}]]\n"
+                  },
+                  "insertAfter": {
+                    "enabled": false,
+                    "after": "### Schedule task",
+                    "insertAtEnd": false,
+                    "considerSubsections": false,
+                    "createIfNotFound": false,
+                    "createIfNotFoundLocation": "top"
+                  },
+                  "newLineCapture": {
+                    "enabled": false,
+                    "direction": "below"
+                  },
+                  "prepend": false,
+                  "task": false,
+                  "openFile": false,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  }
+                }
+              },
+              {
+                "name": "template- breakdown_task",
+                "type": "NestedChoice",
+                "id": "20af832c-5182-4696-8389-d295f75bf4aa",
+                "choice": {
+                  "id": "04f9b42a-bc7b-4351-9866-fd6efd296632",
+                  "name": "template- breakdown_task",
+                  "type": "Template",
+                  "command": false,
+                  "templatePath": "工作目录/储存/templates/Tasks/Breakdown Task.md",
+                  "fileNameFormat": {
+                    "enabled": true,
+                    "format": "{{VALUE:输入分解任务名称}}"
+                  },
+                  "folder": {
+                    "enabled": true,
+                    "folders": [
+                      "工作目录/01任务管理/006_Tasks/Breakdown"
+                    ],
+                    "chooseWhenCreatingNote": false,
+                    "createInSameFolderAsActiveFile": false,
+                    "chooseFromSubfolders": false
+                  },
+                  "appendLink": false,
+                  "openFile": true,
+                  "fileOpening": {
+                    "location": "tab",
+                    "direction": "vertical",
+                    "mode": "default",
+                    "focus": true
+                  },
+                  "fileExistsMode": "Increment the file name",
+                  "setFileExistsBehavior": false
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "23aee3a3-210c-4468-9afd-2fd1904c3e98",
+          "name": "template -notice_record",
+          "type": "Template",
+          "command": true,
+          "templatePath": "工作目录/储存/templates/Tasks/00Notice.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{VALUE:输入项目通知名称}}"
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "工作目录/00通知记录"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "openFile": true,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsMode": "Increment the file name",
+          "setFileExistsBehavior": false
+        },
+        {
+          "id": "9e689d5c-a00d-4a2d-968f-4c5fd17b53ac",
+          "name": "template-monthly-review",
+          "type": "Template",
+          "command": true,
+          "templatePath": "工作目录/储存/templates/ProjectOrganization/Monthly.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "Monthly Review {{DATE:YYYY-MM}}"
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "工作目录/01任务管理/002_Monthly Review"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "openFile": true,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsMode": "Increment the file name",
+          "setFileExistsBehavior": false
+        },
+        {
+          "id": "196664e0-c906-43a6-8f99-11ffb3d6c847",
+          "name": "template-weekly-review",
+          "type": "Template",
+          "command": true,
+          "templatePath": "工作目录/储存/templates/ProjectOrganization/Weekly.md",
+          "fileNameFormat": {
+            "enabled": true,
+            "format": "{{DATE:YYYY-[W]WW}}"
+          },
+          "folder": {
+            "enabled": true,
+            "folders": [
+              "工作目录/01任务管理/003_Weekly Review"
+            ],
+            "chooseWhenCreatingNote": false,
+            "createInSameFolderAsActiveFile": false,
+            "chooseFromSubfolders": false
+          },
+          "appendLink": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          },
+          "fileExistsMode": "Increment the file name",
+          "setFileExistsBehavior": false
+        }
+      ],
+      "collapsed": false
+    },
+    {
+      "id": "d3c7e698-af9e-42a9-b296-e223e19eed57",
+      "name": "Multi- Operation",
+      "type": "Multi",
+      "command": false,
+      "choices": [
+        {
+          "id": "515141f9-1e1d-4eba-8444-e5d953199dce",
+          "name": "capture- file-path",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "[{{value:描述文件路径}}](file:{{VALUE:输入文件绝对路径}})"
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        },
+        {
+          "id": "2e6b232b-3e96-4167-a389-3f23ad67de04",
+          "name": "capture- table_format",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "| 序号  | 文件  | 评价  |\n| :-: | :-: | :-: |\n| 01  |     |     |\n| 02  |     |     |\n| 03  |     |     |\n\n"
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        },
+        {
+          "id": "b29cd440-eb66-4bc3-916b-f0064c16f978",
+          "name": "CommonlyUsedSoftware",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "[Web](file:C:\\Users\\dell\\Desktop\\6\\快捷键.lnk) \n\n[Find](file:D:\\Software\\杨阳全清\\文件查找.exe)\n[geek](file:D:\\Software\\geek\\geek.exe)\n\n[CleanUp](file:D:\\Software\\杨阳全清\\Dism++x64.exe)\n"
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        },
+        {
+          "id": "57cfbcf6-b976-495a-9b8e-b635208b4bb9",
+          "name": "capture- vscode-path",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "[{{value:描述VsCode打开的文件作用}}](vscode://file/{{VALUE:输入文件(夹)绝对路径}})"
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        },
+        {
+          "id": "930f96ee-d25a-4d69-b27e-237b36a54116",
+          "name": "capture- VideoTimestamp",
+          "type": "Capture",
+          "command": true,
+          "appendLink": false,
+          "captureTo": "",
+          "captureToActiveFile": true,
+          "createFileIfItDoesntExist": {
+            "enabled": false,
+            "createWithTemplate": false,
+            "template": ""
+          },
+          "format": {
+            "enabled": true,
+            "format": "[{{value:描述该时间戳的作用}}]({{VALUE:输入时间戳代码}})"
+          },
+          "insertAfter": {
+            "enabled": false,
+            "after": "",
+            "insertAtEnd": false,
+            "considerSubsections": false,
+            "createIfNotFound": false,
+            "createIfNotFoundLocation": "top"
+          },
+          "newLineCapture": {
+            "enabled": false,
+            "direction": "below"
+          },
+          "prepend": false,
+          "task": false,
+          "openFile": false,
+          "fileOpening": {
+            "location": "tab",
+            "direction": "vertical",
+            "mode": "default",
+            "focus": true
+          }
+        }
+      ],
+      "collapsed": true
+    },
+    {
+      "id": "51d7c5de-310b-4bc8-835d-40cbac9603c4",
+      "name": "template-Document-Course",
+      "type": "Template",
+      "command": true,
+      "templatePath": "工作目录/储存/templates/Lecture/Document Course Templater.md",
+      "fileNameFormat": {
+        "enabled": true,
+        "format": "0. {{value:请输入课程名}}"
+      },
+      "folder": {
+        "enabled": true,
+        "folders": [
+          "学习记录/笔记/文档学习"
+        ],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "appendLink": false,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsMode": "Increment the file name",
+      "setFileExistsBehavior": false
+    },
+    {
+      "id": "0454aed0-6803-427b-b076-485d6917ca65",
+      "name": "capture -file_create",
+      "type": "Capture",
+      "command": false,
+      "onePageInput": "never",
+      "appendLink": false,
+      "captureTo": "",
+      "captureToActiveFile": true,
+      "createFileIfItDoesntExist": {
+        "enabled": false,
+        "createWithTemplate": false,
+        "template": ""
+      },
+      "format": {
+        "enabled": true,
+        "format": "<% tp.file.creation_date(\"YYYY-MM-DD-dddd\") %>"
+      },
+      "insertAfter": {
+        "enabled": false,
+        "after": "",
+        "insertAtEnd": false,
+        "considerSubsections": false,
+        "createIfNotFound": false,
+        "createIfNotFoundLocation": "top"
+      },
+      "newLineCapture": {
+        "enabled": false,
+        "direction": "below"
+      },
+      "prepend": false,
+      "task": false,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      }
+    },
+    {
+      "id": "533d53d5-22e7-4cd6-8724-181033563d4b",
+      "name": "test",
+      "type": "Capture",
+      "command": false,
+      "appendLink": false,
+      "captureTo": "",
+      "captureToActiveFile": true,
+      "createFileIfItDoesntExist": {
+        "enabled": false,
+        "createWithTemplate": false,
+        "template": ""
+      },
+      "format": {
+        "enabled": false,
+        "format": ""
+      },
+      "insertAfter": {
+        "enabled": false,
+        "after": "",
+        "insertAtEnd": false,
+        "considerSubsections": false,
+        "createIfNotFound": false,
+        "createIfNotFoundLocation": "top"
+      },
+      "newLineCapture": {
+        "enabled": false,
+        "direction": "below"
+      },
+      "prepend": false,
+      "task": false,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      }
+    },
+    {
+      "id": "b7739a85-08d7-41f4-ab94-baec4ac07e58",
+      "name": "capture -pdf",
+      "type": "Capture",
+      "command": true,
+      "appendLink": false,
+      "captureTo": "",
+      "captureToActiveFile": true,
+      "createFileIfItDoesntExist": {
+        "enabled": false,
+        "createWithTemplate": false,
+        "template": ""
+      },
+      "format": {
+        "enabled": true,
+        "format": "[[2025-PAD操作说明书.pdf#page={{value:the page number?}}|{{VALUE:What does it talk about?}}]]"
+      },
+      "insertAfter": {
+        "enabled": false,
+        "after": "",
+        "insertAtEnd": false,
+        "considerSubsections": false,
+        "createIfNotFound": false,
+        "createIfNotFoundLocation": "top"
+      },
+      "newLineCapture": {
+        "enabled": false,
+        "direction": "below"
+      },
+      "prepend": false,
+      "task": false,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      }
+    },
+    {
+      "id": "c682715f-9f08-4bb9-8b84-0c18ade51f53",
+      "name": "micro- MeetingRecord",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "micro- MeetingRecord",
+        "id": "abcaacf8-67f2-452e-8ff6-3a9b26b28224",
+        "commands": [
+          {
+            "name": "capture -MeetingRecord",
+            "type": "NestedChoice",
+            "id": "87cc782c-ffa3-4f30-8d0d-3a59b789e14e",
+            "choice": {
+              "id": "ab23241a-66c7-4edd-b013-9829c2aef418",
+              "name": "capture -MeetingRecord",
+              "type": "Capture",
+              "command": false,
+              "appendLink": false,
+              "captureTo": "",
+              "captureToActiveFile": true,
+              "createFileIfItDoesntExist": {
+                "enabled": true,
+                "createWithTemplate": true,
+                "template": "工作目录/储存/templates/ProjectOrganization/Daily.md"
+              },
+              "format": {
+                "enabled": true,
+                "format": "[[{{VALUE:输入报告标题}}]]"
+              },
+              "insertAfter": {
+                "enabled": false,
+                "after": "",
+                "insertAtEnd": false,
+                "considerSubsections": false,
+                "createIfNotFound": false,
+                "createIfNotFoundLocation": "top"
+              },
+              "newLineCapture": {
+                "enabled": false,
+                "direction": "below"
+              },
+              "prepend": false,
+              "task": false,
+              "openFile": false,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              }
+            }
+          },
+          {
+            "name": "template- MeetingRecord",
+            "type": "NestedChoice",
+            "id": "2337d348-7808-4f50-84f4-5690237ea385",
+            "choice": {
+              "id": "04f9b42a-bc7b-4351-9866-fd6efd296632",
+              "name": "template- MeetingRecord",
+              "type": "Template",
+              "command": false,
+              "templatePath": "工作目录/储存/templates/Record/MeetingRecord.md",
+              "fileNameFormat": {
+                "enabled": true,
+                "format": "{{VALUE:输入报告标题}}"
+              },
+              "folder": {
+                "enabled": true,
+                "folders": [
+                  "工作目录/03会议整理"
+                ],
+                "chooseWhenCreatingNote": false,
+                "createInSameFolderAsActiveFile": false,
+                "chooseFromSubfolders": false
+              },
+              "appendLink": false,
+              "openFile": true,
+              "fileOpening": {
+                "location": "tab",
+                "direction": "vertical",
+                "mode": "default",
+                "focus": true
+              },
+              "fileExistsMode": "Nothing",
+              "setFileExistsBehavior": false
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "inputPrompt": "single-line",
+  "devMode": false,
+  "templateFolderPath": "",
+  "announceUpdates": true,
+  "version": "2.4.0",
+  "globalVariables": {},
+  "onePageInputEnabled": false,
+  "disableOnlineFeatures": true,
+  "enableRibbonIcon": false,
+  "showCaptureNotification": true,
+  "ai": {
+    "defaultModel": "Ask me",
+    "defaultSystemPrompt": "As an AI assistant within Obsidian, your primary goal is to help users manage their ideas and knowledge more effectively. Format your responses using Markdown syntax. Please use the [[Obsidian]] link format. You can write aliases for the links by writing [[Obsidian|the alias after the pipe symbol]]. To use mathematical notation, use LaTeX syntax. LaTeX syntax for larger equations should be on separate lines, surrounded with double dollar signs ($$). You can also inline math expressions by wrapping it in $ symbols. For example, use $$w_{ij}^{\text{new}}:=w_{ij}^{\text{current}}+etacdotdelta_jcdot x_{ij}$$ on a separate line, but you can write \"($eta$ = learning rate, $delta_j$ = error term, $x_{ij}$ = input)\" inline.",
+    "promptTemplatesFolderPath": "",
+    "showAssistant": true,
+    "providers": [
+      {
+        "name": "OpenAI",
+        "endpoint": "https://api.openai.com/v1",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "text-davinci-003",
+            "maxTokens": 4096
+          },
+          {
+            "name": "gpt-3.5-turbo",
+            "maxTokens": 4096
+          },
+          {
+            "name": "gpt-3.5-turbo-16k",
+            "maxTokens": 16384
+          },
+          {
+            "name": "gpt-3.5-turbo-1106",
+            "maxTokens": 16385
+          },
+          {
+            "name": "gpt-4",
+            "maxTokens": 8192
+          },
+          {
+            "name": "gpt-4-32k",
+            "maxTokens": 32768
+          },
+          {
+            "name": "gpt-4-1106-preview",
+            "maxTokens": 128000
+          },
+          {
+            "name": "gpt-4-turbo",
+            "maxTokens": 128000
+          },
+          {
+            "name": "gpt-4o",
+            "maxTokens": 128000
+          },
+          {
+            "name": "gpt-4o-mini",
+            "maxTokens": 128000
+          }
+        ],
+        "autoSyncModels": false
+      },
+      {
+        "name": "Gemini",
+        "endpoint": "https://generativelanguage.googleapis.com",
+        "apiKey": "",
+        "models": [
+          {
+            "name": "gemini-1.5-pro",
+            "maxTokens": 1000000
+          },
+          {
+            "name": "gemini-1.5-flash",
+            "maxTokens": 1000000
+          },
+          {
+            "name": "gemini-1.5-flash-8b",
+            "maxTokens": 1000000
+          }
+        ],
+        "autoSyncModels": false
+      }
+    ]
+  },
+  "migrations": {
+    "migrateToMacroIDFromEmbeddedMacro": true,
+    "useQuickAddTemplateFolder": true,
+    "incrementFileNameSettingMoveToDefaultBehavior": true,
+    "mutualExclusionInsertAfterAndWriteToBottomOfFile": true,
+    "setVersionAfterUpdateModalRelease": true,
+    "addDefaultAIProviders": true,
+    "removeMacroIndirection": true,
+    "migrateFileOpeningSettings": true
+  }
+}

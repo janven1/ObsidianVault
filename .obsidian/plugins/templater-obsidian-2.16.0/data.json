@@ -1,0 +1,61 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "工作目录/储存/templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "工作目录/任务管理/003_Weekly Review",
+      "template": "工作目录/储存/templates/ProjectOrganization/Weekly.md"
+    },
+    {
+      "folder": "工作目录/储存/拓展/methodology",
+      "template": "工作目录/储存/templates/Folder-template/MethodologyRecord.md"
+    },
+    {
+      "folder": "学习记录/笔记/文档学习",
+      "template": "工作目录/储存/templates/Folder-template/DocumentTemplate.md"
+    },
+    {
+      "folder": "学习记录/笔记/网课听讲",
+      "template": "工作目录/储存/templates/Folder-template/Template-Video-Learn.md"
+    },
+    {
+      "folder": "学习记录/笔记/Software",
+      "template": "工作目录/储存/templates/Folder-template/Template-Notes-Software.md"
+    },
+    {
+      "folder": "学习记录/笔记/课程学习",
+      "template": "工作目录/储存/templates/Folder-template/Template-Study-Note-Lecture.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    "工作目录/储存/templates/NotesOperation/Insert Callouts.md",
+    "工作目录/储存/templates/BasicTemplate/basic1.md",
+    "工作目录/储存/templates/ProjectOrganization/Task.md",
+    "工作目录/储存/templates/Vedio/template- video_record.md",
+    "工作目录/储存/templates/BasicTemplate/basic2.md",
+    "工作目录/储存/templates/DailyLog/I&Q in a daily.md"
+  ],
+  "startup_templates": [],
+  "intellisense_render": 1
+}

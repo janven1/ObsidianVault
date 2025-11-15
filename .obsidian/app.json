@@ -1,0 +1,23 @@
+{
+  "promptDelete": false,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 92
+  },
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "/",
+  "showUnsupportedFiles": true,
+  "propertiesInDocument": "visible",
+  "newFileLocation": "current",
+  "showLineNumber": true,
+  "showIndentGuide": true,
+  "rightToLeft": false,
+  "showInlineTitle": true,
+  "readableLineLength": false,
+  "defaultViewMode": "source",
+  "vimMode": true,
+  "uriCallbacks": false
+}

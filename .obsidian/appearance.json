@@ -1,0 +1,18 @@
+{
+  "theme": "moonstone",
+  "accentColor": "#3cb371",
+  "baseFontSize": 15,
+  "nativeMenus": false,
+  "monospaceFontFamily": "Fira Code",
+  "cssTheme": "AnuPpuccin",
+  "baseFontSizeAction": false,
+  "textFontFamily": "霞鹜文楷",
+  "showRibbon": false,
+  "showViewHeader": true,
+  "interfaceFontFamily": "霞鹜文楷",
+  "enabledCssSnippets": [
+    "custom-rainbow-colors",
+    "extended-colorschemes",
+    "relative-number-vim"
+  ]
+}
